@@ -9,56 +9,69 @@
 <body><main>
 <p class="crumb"><a href="../">← All apps</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Key Loft (com.aaatech.keyloft) · Last updated: November 2026</p>
+<p class="meta">Key Loft (com.aaatech.keyloft) · Last updated: December 2026</p>
 
-<p>This Privacy Policy explains how <strong>Key Loft</strong> (the "App"), published by <strong>AAATechnologies</strong> ("we", "us", "our"), handles your data and privacy. Key Loft is a password manager, so we built it to keep your secrets to yourself: <strong>everything you save in your vault is encrypted and stored only on your device. We do not upload it to any server, and we cannot see it.</strong> There is no account to create.</p>
+<p>This Privacy Policy explains how <strong>Key Loft</strong> (the "App"), published by <strong>AAATechnologies</strong> ("we", "us", "our"), handles your data and privacy. Key Loft is a password manager, so we built it to keep your secrets to yourself: <strong>everything you save in your vault is encrypted on your device. We never receive it and cannot read it.</strong> There is no account to create. The only copies that ever leave your device are ones you make yourself (a backup file, a CSV export, or an automatic backup to your own Google Drive), and all of them except a CSV export stay encrypted.</p>
 
 <h2>1. Your Vault Stays on Your Device, Encrypted</h2>
 <p>The App keeps the following in an encrypted database in its private storage on your device:</p>
 <ul>
 <li><strong>Your entries:</strong> the titles and values you save, such as usernames, passwords, account numbers, PINs, websites, security answers and notes.</li>
 <li><strong>Your categories:</strong> their names, icons, colours, fields and which ones you have starred.</li>
+<li><strong>Authenticator codes</strong> (Key Loft Pro): the account names and the setup keys used to make two-step verification codes.</li>
 <li><strong>Your recent searches.</strong></li>
 </ul>
-<p>The database is encrypted with AES-256. Its key is created on your device and protected by your device's secure hardware (Android Keystore), sealed with your master password, your recovery codes and, if you turn it on, your fingerprint. We never receive your master password, your recovery codes or your vault key, so we cannot open your vault or recover it for you. If you forget your master password and lose your recovery codes, your vault cannot be opened.</p>
-<p>None of your vault data is sent to us or to any third party. Uninstalling the App deletes it. The vault and its keys are left out of Android's device backup, because a copy could not be opened on another device.</p>
+<p><strong>Attachments</strong> (Key Loft Pro): files you add, such as photos you take, documents you scan or files you choose, are each encrypted with AES-256-GCM and kept in the App's private storage; only their names, types and sizes are in the database. When you open an attachment, the App decrypts a temporary copy for the app you open it with, and deletes that copy when you return to Key Loft or the vault locks.</p>
+<p>The database is encrypted with AES-256, using a random key created on your device. That key is sealed (PBKDF2-HMAC-SHA256 with 600,000 rounds and AES-256-GCM) with your master password and with each of your recovery codes and, if you turn it on, with a fingerprint-protected key in your device's secure hardware (Android Keystore). We never receive your master password, your recovery codes or your vault key, so we cannot open your vault or recover it for you. If you forget your master password and lose your recovery codes, your vault cannot be opened.</p>
+<p>Uninstalling the App, or using <em>Settings → Reset Key Loft</em>, deletes your vault, attachments and keys from the device. The vault and its keys are left out of Android's device backup, because a copy could not be opened on another device.</p>
 
 <h2>2. Settings</h2>
-<p>Your app settings (theme, auto-lock time, clipboard clearing, whether screenshots are allowed, and the password generator's options) are stored on your device without your vault data. If you have turned on Android's own device backup, Android may include these settings in the backup stored in your Google account; that backup is managed by Google and Android, and we have no access to it.</p>
+<p>Your app settings (theme, auto-lock time, clipboard clearing, whether screenshots are allowed, the password generator's options, your automatic backup choices, and whether you have Key Loft Pro) are stored on your device without your vault data. If you have turned on Android's own device backup, Android may include these settings in the backup stored in your Google account; that backup is managed by Google and Android, and we have no access to it.</p>
 
 <h2>3. Fingerprint Unlock</h2>
 <p>If you turn on fingerprint unlock, the App asks Android to confirm your fingerprint using your device's own fingerprint system (<code>USE_BIOMETRIC</code>). Your fingerprint never leaves your device's secure hardware and is never available to the App or to us; the App only receives a yes or no from Android.</p>
 
-<h2>4. Clipboard, Screenshots and Voice Search</h2>
+<h2>4. Clipboard, Screenshots, Voice Search and Scanning</h2>
 <ul>
-<li><strong>Clipboard:</strong> when you copy a hidden value, the App marks it as sensitive and, unless you turn this off in Settings, clears it from the clipboard after 30 seconds.</li>
+<li><strong>Clipboard:</strong> when you copy a hidden value or an authenticator code, the App marks it as sensitive and, unless you turn this off in Settings, clears it from the clipboard after 30 seconds.</li>
 <li><strong>Screenshots:</strong> by default the App blocks screenshots and hides its content in the recent apps screen. You can allow screenshots in Settings.</li>
 <li><strong>Voice search:</strong> if you tap the microphone in Search, your device's speech recognition service turns what you say into text. That service is provided by your device (for example Google), not by us, and handles the audio under its own privacy policy. The App receives only the text.</li>
+<li><strong>Camera, document scanner and QR scanner:</strong> the App does not ask for camera permission. "Take a photo" uses your device's camera app; "Scan a document" and "Scan QR code" use Google's scanners in Google Play services, which run on your device. The App receives only the photo, the scanned PDF or the text of the QR code, and stores them encrypted as described above.</li>
 </ul>
 
-<h2>5. Advertising</h2>
+<h2>5. Backups and Exports</h2>
+<ul>
+<li><strong>Backup files</strong> (free): <em>Create backup file</em> saves your whole vault, attachments and authenticator codes included, to a place you choose. The file is encrypted with a backup password you pick (PBKDF2-HMAC-SHA256 with 600,000 rounds and AES-256-GCM); without that password it cannot be opened, by us or anyone else.</li>
+<li><strong>CSV export</strong> (free): <em>Export to CSV</em> writes your entries to a spreadsheet file <strong>that is not encrypted</strong>. The App asks for your master password and warns you first. Keep such a file safe and delete it when you are done. CSV files never include attachments or authenticator setup keys. <em>Import from CSV</em> reads a file you choose and adds its entries to your vault.</li>
+<li><strong>Automatic backup to Google Drive</strong> (Key Loft Pro, off unless you turn it on): the App asks you to sign in with Google and allow access to Google Drive's <em>app data folder</em> (the <code>drive.appdata</code> permission). With it, the App can see only its own hidden folder in your Drive, never your other files. Each backup is encrypted on your device with your vault key before it is sent, and can only be opened with your master password or a recovery code. Backups are stored in your own Google Drive under Google's terms and count towards your Drive storage; the last three are kept. We never receive them or your Google account details beyond the access you grant. To stop, turn automatic backup off; you can also remove Key Loft's access in your Google Account settings, and delete its hidden data in Google Drive under <em>Settings → Manage apps</em>.</li>
+</ul>
+
+<h2>6. Key Loft Pro Purchases</h2>
+<p>Key Loft Pro is sold through Google Play, as a yearly subscription or a one-time purchase. Google Play handles payment; we never receive your payment details. The App asks Google Play on your device whether you have Pro and remembers the answer on your device so Pro works offline. We do not run a server and do not receive your purchase history. Subscriptions are managed and cancelled in Google Play.</p>
+
+<h2>7. Advertising</h2>
 <p>The App does not show advertisements.</p>
 
-<h2>6. App Analytics &amp; Service Diagnostics</h2>
+<h2>8. App Analytics &amp; Service Diagnostics</h2>
 <p>To improve app performance and user experience, the App uses Google Firebase services:</p>
 <ul>
-<li><strong>Google Firebase Analytics:</strong> Collects general usage events (such as app opens, sessions and screens viewed), device model, operating system version, app version and approximate country. These are linked to a random app-instance ID and, where available, the Android Advertising ID. Your vault contents, master password, recovery codes and searches are never sent.</li>
+<li><strong>Google Firebase Analytics:</strong> Collects general usage events (such as app opens, sessions and screens viewed), device model, operating system version, app version and approximate country. These are linked to a random app-instance ID and, where available, the Android Advertising ID. Your vault contents, attachments, authenticator codes, master password, recovery codes and searches are never sent.</li>
 <li><strong>Google Firebase Remote Config:</strong> Helps manage app configuration settings and feature flags. It transmits basic app version and device model information.</li>
 <li><strong>Google Firebase Crashlytics:</strong> Collects crash reports and diagnostic stack traces when an error occurs. These reports contain device hardware specs, OS version, and app state at the time of the crash, helping us fix technical issues. Crash reports never contain your vault contents or passwords.</li>
 </ul>
 <p>Data processed by Firebase services is handled in accordance with the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security Guidelines</a>.</p>
 <p><strong>Retention and deletion:</strong> Analytics data is kept for up to 14 months and crash reports for 90 days, after which they are deleted automatically. You can reset your Advertising ID in your Android settings under <em>Google → Ads</em>. To ask us to delete data linked to your device, email us at the address below.</p>
 
-<h2>7. Data Security</h2>
-<p>Your vault is encrypted on your device and locks itself when you leave the App (after the delay you choose), and sign-in pauses after too many wrong attempts. Because your data remains on your device, we also recommend securing your device with a PIN, pattern, or biometric lock.</p>
+<h2>9. Data Security</h2>
+<p>Your vault is encrypted on your device. It locks itself when you leave the App (after the delay you choose) or when you tap <em>Lock now</em>, its database is closed and its key wiped from memory when it locks, and sign-in pauses after too many wrong attempts. Because your data remains on your device, we also recommend securing your device with a PIN, pattern, or biometric lock. <em>Settings → How your vault is protected</em> describes the encryption in the App.</p>
 
-<h2>8. Children's Privacy</h2>
+<h2>10. Children's Privacy</h2>
 <p>The App is not directed at children under the age of 13. We do not knowingly collect personal information from children.</p>
 
-<h2>9. Changes to This Privacy Policy</h2>
-<p>We may update our Privacy Policy from time to time, for example when we add features such as backup or sync. Any updates will be published on this page with a revised "Last updated" date.</p>
+<h2>11. Changes to This Privacy Policy</h2>
+<p>We may update our Privacy Policy from time to time, for example when we add features. Any updates will be published on this page with a revised "Last updated" date.</p>
 
-<h2>10. Contact Us</h2>
+<h2>12. Contact Us</h2>
 <p>If you have any questions or concerns regarding this Privacy Policy, please contact us at:<br>
 Email: <a href="mailto:aaatech2014@gmail.com">aaatech2014@gmail.com</a></p>
 
