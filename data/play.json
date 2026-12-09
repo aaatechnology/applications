@@ -1,0 +1,188 @@
+{
+ "com.aatech.astrology": {
+  "title": "Astrology: Jadhagam & Panchang",
+  "short": "Accurate Vedic Horoscope, Daily Panchang, Hora, Pancha Pakshi & Matchmaking.",
+  "description": "Discover accurate Vedic Astrology calculations right at your fingertips! Whether you want to generate a detailed birth chart (Jadhagam), check daily Panchangam, calculate Hora timings, or find marriage compatibility (Jadhaga Porutham), Astrosoft Astrology provides high-precision planetary calculations and comprehensive astrological insights in both Tamil and English.\n\nBuilt with advanced astronomical algorithms, Astrosoft provides sub-arcsecond accuracy matched with Swiss Ephemeris data, ensuring 100% precision for your birth charts, Dasa periods, and auspicious timings.\n\n=========================================\n🌟 KEY FEATURES OF ASTROSOFT ASTROLOGY\n=========================================\n\n🔮 1. DETAILED BIRTH CHART (JADHAGAM / KUNDLI)\n• Complete Birth Chart with South Indian and North Indian Chart Styles.\n• Precise Ascendant (Lagna), Rasi, Nakshatra, and Pada calculations.\n• High-precision planetary positions for Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, Ketu, and Mandi.\n• Instant Retrograde (Vakra Gati) motion indicators.\n• Divisional Varga Charts: Navamsa (D9), Hora (D2), Drekkana (D3), Saptamsa (D7), Dasamsa (D10), Dwadasamsa (D12), Trimshamsa (D30), and more.\n\n📅 2. DAILY PANCHANGAM & KIZHAMAI\n• The 5 Core Limbs: Tithi, Nakshatra, Yoga, Karana, and Vara (Weekday).\n• Accurate Local Sunrise & Sunset timings.\n• Auspicious & Inauspicious Timings: Rahu Kalam, Yamagandam, and Kulikai Kalam.\n• Yogi, Avayogi, Shoonya Rasis, and Star Devata (Athithevadai) details.\n• Tamil Month, Tamil Year (60-Year Cycle), Ritu, and Pancha Bhuta elements.\n\n⏰ 3. HORA TIMETABLE (DAY & NIGHT HORAS)\n• Complete 24-Hour Hora schedule calculated from precise local sunrise.\n• Day & Night Hora breakdown with Hora Lords (Sun, Venus, Mercury, Moon, Saturn, Jupiter, Mars).\n• Auspicious and Inauspicious Hora indicators for optimal daily planning.\n\n💞 4. MARRIAGE MATCHMAKING (JADHAGA PORUTHAM)\n• Comprehensive 10-Porutham / 12-Porutham compatibility analysis.\n• Detailed Porutham scores: Dina, Gana, Mahendra, Stree Deergam, Yoni, Rasi, Rasi Athipathi, Vasya, Rajju, and Vedha.\n• Gender filtering and profile selection.\n• Dosha evaluation (Sevvai Dosham / Manglik & Rahu-Ketu Dosham).\n\n⏳ 5. VIMSHOTTARI DASA & BHUKTHI PERIODS\n• Complete Dasa, Bhukthi, and Antardasa timeline.\n• Balance of Dasa at birth with precise end dates.\n\n📄 6. PDF REPORT GENERATION & DOWNLOAD\n• Export multi-page Horoscope and Matchmaking reports directly to your Downloads folder.\n• Share PDF birth chart reports instantly with family or clients.\n\n🌐 7. MULTILINGUAL & 100% OFFLINE CAPABLE\n• Seamless toggle between Tamil (தமிழ்) and English.\n• Works completely offline with zero internet requirement for calculations.\n\n=========================================\n🔒 PRIVACY & PRECISION GUARANTEE\n=========================================\nYour birth data is saved securely on your device and never shared with third parties. Astrosoft uses pure analytical ephemeris engines to ensure lightning-fast, zero-ad-latency calculations.\n\nDownload Astrosoft Astrology today and explore your planetary journey!",
+  "whatsnew": "",
+  "feature": "feature-graphic.png",
+  "shots": [
+   "screenshot-01.png",
+   "screenshot-02.png",
+   "screenshot-03.png",
+   "screenshot-04.png",
+   "screenshot-05.png"
+  ]
+ },
+ "com.aaatech.fileexplorer": {
+  "title": "File Manager: File Explorer",
+  "short": "Fast file manager: storage analysis, transfer to PC, USB drives and themes",
+  "description": "File Manager is a clean, fast and simple way to browse, organise and free up space on your phone.\n\n★ Everything in one place\n• Browse internal storage, SD cards and USB drives (USB OTG)\n• Quick shortcuts to Downloads, Images, Videos, Audio and PDFs\n• Libraries for Documents, Archives and APK files\n• Recent files and bookmarks for the folders you use most\n\n★ See what's using your storage\n• Storage analysis shows space used by images, videos, audio, documents, apps and more\n• Find your largest files and delete what you don't need in a couple of taps\n\n★ Transfer files to your PC, without cables\n• Start the built-in FTP server and open the address on your computer\n• Copy files both ways over Wi-Fi; stop the server from the notification at any time\n\n★ Powerful file tools\n• Copy, move, rename, delete and share files and folders\n• Compress files to ZIP and extract archives\n• Search inside any folder\n• Grid or list view, sorting by name, date or size\n• Built-in text editor for notes and plain-text files\n• Connect to FTP and FTPS servers\n• Root access for rooted devices\n• Back up installed apps as APK files\n\n★ Make it yours\n• Light, dark and AMOLED black themes\n• Wallpaper colours on Android 12 and later\n• Choice of fonts\n\n★ Upgrade to Pro\n• Option to remove ads with an ad-free Pro upgrade\n• Unlock all premium customization features\n\nFile Manager needs the \"All files access\" permission to show and manage all the files on your\ndevice. Your files stay on your device; the app doesn't upload them anywhere.",
+  "whatsnew": "• USB drives work again on the latest Android versions\n• See copy progress inside large files, with Cancel and a notification\n• Extract RAR and GZIP (.tar.gz) archives, not only ZIP\n• Hidden files and folders now look faded\n• Root browsing fixed (turn it on in Settings › Advanced)\n• The apps list refreshes when you install or remove apps\n• The folder animations setting works\n• Opening storage from system Settings goes to the right place"
+ },
+ "com.aaatech.fileexplorer.pro": {
+  "title": "File Manager Pro: Explorer",
+  "short": "Ad-free file manager: storage analysis, transfer to PC, USB drives and themes",
+  "description": "File Manager Pro is a clean, fast and ad-free way to browse, organise and free up space on your phone.\n\n★ Everything in one place\n• Browse internal storage, SD cards and USB drives (USB OTG)\n• Quick shortcuts to Downloads, Images, Videos, Audio and PDFs\n• Libraries for Documents, Archives and APK files\n• Recent files and bookmarks for the folders you use most\n\n★ See what's using your storage\n• Storage analysis shows space used by images, videos, audio, documents, apps and more\n• Find your largest files and delete what you don't need in a couple of taps\n\n★ Transfer files to your PC, without cables\n• Start the built-in FTP server and open the address on your computer\n• Copy files both ways over Wi-Fi; stop the server from the notification at any time\n\n★ Powerful file tools\n• Copy, move, rename, delete and share files and folders\n• Compress files to ZIP and extract archives\n• Search inside any folder\n• Grid or list view, sorting by name, date or size\n• Built-in text editor for notes and plain-text files\n• Connect to FTP and FTPS servers\n• Root access for rooted devices\n• Back up installed apps as APK files\n\n★ Make it yours\n• Light, dark and AMOLED black themes\n• Wallpaper colours on Android 12 and later\n• Choice of fonts\n\n★ Pro\n• No ads, ever\n• Every feature included with a one-time purchase\n\nFile Manager Pro needs the \"All files access\" permission to show and manage all the files on your\ndevice. Your files stay on your device; the app doesn't upload them anywhere.",
+  "whatsnew": "• USB drives work again on the latest Android versions\n• See copy progress inside large files, with Cancel and a notification\n• Extract RAR and GZIP (.tar.gz) archives, not only ZIP\n• Hidden files and folders now look faded\n• Root browsing fixed (turn it on in Settings › Advanced)\n• The apps list refreshes when you install or remove apps\n• The folder animations setting works\n• Opening storage from system Settings goes to the right place"
+ },
+ "com.aaatech.flashlight": {
+  "title": "Flashlight - Torch, Torchlight",
+  "short": "Simple flash light",
+  "description": "Simplest flash light app\n\nFeatures\n--------------\n* Quick flash light\n* Screen flash\n* Stroboscope",
+  "whatsnew": "* Performance improvement\n* Improved quick-access tile and widget functionality",
+  "feature": "feature-graphic.png",
+  "shots": [
+   "screenshot-01.png",
+   "screenshot-02.png",
+   "screenshot-03.png"
+  ]
+ },
+ "com.aaatech.ifsccode": {
+  "title": "India Bank IFSC Code Finder",
+  "short": "This app used to find the IFSC Code for All Indian banks in offline too.",
+  "description": "This app used to find the IFSC Code for All Indian banks. This app works in offline too.\n\nUpcoming features:\n* Direction to find bank in Google map\n* Remove the Ad\n* Recent bank details",
+  "whatsnew": "- New: Remove Ads — a one-time purchase to remove all ads from the app. Restore it anytime from the About screen.\n- Refreshed About screen showing the app version and build number.\n- Bank details: the ad now sits below the details instead of being pinned to the bottom.\n- Stability and performance improvements.\n- Smoother transitions between screens.",
+  "feature": "feature-graphic.png",
+  "shots": [
+   "screenshot-01.png",
+   "screenshot-02.png",
+   "screenshot-03.png",
+   "screenshot-04.png",
+   "screenshot-05.png",
+   "screenshot-06.png",
+   "screenshot-07.png",
+   "screenshot-08.png",
+   "screenshot-09.png",
+   "screenshot-10.png",
+   "screenshot-11.png",
+   "screenshot-12.png",
+   "screenshot-13.png",
+   "screenshot-14.png",
+   "screenshot-15.png"
+  ]
+ },
+ "com.aaatech.keyloft": {
+  "title": "Keyloft: Password Manager",
+  "short": "Passwords, PINs and accounts in one encrypted vault that stays on your phone.",
+  "description": "Your passwords, PINs and account details, in one encrypted vault on your phone.\n\nKey Loft is a private password manager. Everything you save is encrypted on your device and opened with your master password or your fingerprint. No account to create, nothing to sync: your vault stays on your phone.\n\nENCRYPTED ON YOUR PHONE\n• Your vault is stored in an encrypted database (AES-256), and its key is protected by your phone's secure hardware\n• The key is sealed with your master password; Key Loft never stores the password itself\n• Your vault is left out of Android's cloud backup, so a copy can't be opened anywhere else\n\nUNLOCK IN A TOUCH\n• Sign in with your master password, or turn on fingerprint unlock\n• Two recovery codes, shown once at setup, get you back in if you forget your password\n• Too many wrong tries pause sign-in for five minutes\n• Auto-lock when you leave the app: immediately, or after 1, 5 or 15 minutes, or an hour\n\nORGANISED YOUR WAY\n• Start with ready-made categories like Banking, Work, Travel and Cards, or add your own with an icon and colour\n• Each category has its own fields: username, password, account number, PIN, website, notes, or anything you add\n• Mark fields as hidden so they stay masked until you need them\n• Star your most-used categories and drag them into the order you like\n\nFIND ANYTHING FAST\n• Search titles, usernames, websites and notes in an instant\n• Hidden fields are never searched, so passwords and PINs stay out of results\n• Recent searches and quick jumps to your categories\n\nSTRONG PASSWORDS, MADE FOR YOU\n• A password generator with the length and characters you choose\n• Fill a new password straight into an entry\n• A strength meter shows how hard each password is to guess\n\nCAREFUL WITH YOUR SECRETS\n• Revealed values hide again after 30 seconds, and when you leave the app\n• Copied passwords are marked sensitive and cleared from the clipboard after 30 seconds\n• Screenshots are blocked and Key Loft is hidden in recent apps (you can allow screenshots in Settings)\n\nEASY ON THE EYES\n• Light, Dark and an AMOLED theme with true black, or follow your phone's setting\n\nKey Loft is made by AAA Technology.\n\nFeature graphic alt text (87/140):\n\nKey Loft keeps your passwords and account details in one encrypted vault on your phone.",
+  "whatsnew": "Key Loft 1.0: your passwords, encrypted on this phone.\n- One master password, with recovery codes and fingerprint unlock\n- Categories with your own fields, favorites, search and a password generator\n- Auto-lock, one-tap Lock now and screenshot blocking\n- Encrypted backup files and CSV import/export\n- Key Loft Pro: authenticator codes, encrypted attachments, automatic Google Drive backup and the AMOLED theme\n- Your passwords, encrypted on this phone.",
+  "feature": "feature-graphic.png",
+  "shots": [
+   "screenshot-01.png",
+   "screenshot-02.png",
+   "screenshot-03.png",
+   "screenshot-04.png",
+   "screenshot-05.png",
+   "screenshot-06.png"
+  ]
+ },
+ "com.aaatech.notificationlog": {
+  "title": "Notification Logger & History",
+  "short": "Never miss a notification. Recover dismissed alerts, privately on your phone.",
+  "description": "Notification Logger keeps a private history of every notification on your phone, including the ones you swiped away and messages the sender deleted.\n\nDismissed something before you read it? Saw \"This message was deleted\" in a chat? If it arrived as a notification, Notification Logger saved a copy. Open the app and read it.\n\nEVERYTHING STAYS ON YOUR PHONE\n• Your notification log is stored only on this device\n• It is never uploaded, and there's no account to sign up for\n• Switch off message-text logging, or exclude apps you'd rather keep out\n• Delete one entry, or everything, anytime\n\nFREE\n• Automatic logging of every notification\n• A clean list with app icons, grouped by day, with conversations folded together\n• Full details: text, images, and the phone's state at that moment (battery, network, ringer, screen)\n• Search the last 7 days\n• Exclude apps you'd rather not log\n• Export your log as JSON\n• Light and dark theme, with your wallpaper colours on Android 12+\n\nPRO: ONE-TIME PURCHASE, NO SUBSCRIPTION\n• See deleted and removed messages, with the reason they disappeared\n• Unlimited history (on the free plan, older entries are kept, just locked)\n• Advanced filters: app, date range, removed only, category\n• Export to CSV\n• App insights: who notifies you most, and when\n• Keyword alerts\n• App lock with fingerprint or PIN\n• No ads\n\nBought Notification Logger before it went free? Thank you. If it's still installed, Pro unlocks automatically after the update, free. Reinstalled it or moved to a new phone? Write to us and we'll send you a code.\n\nHOW NOTIFICATION ACCESS IS USED\nAndroid only lets an app read notifications through a special permission called Notification access. Notification Logger uses it for one thing: saving notifications to the log on your phone. It doesn't read your screen, your keyboard or your chats inside other apps, only what appears as a notification.\n\nOPTIONAL: LOCATION AND ACTIVITY TAGS\nIf you choose, each notification can be tagged with your approximate location and activity (walking, in a vehicle) when it arrived. It's off unless you turn it on, and stays on your phone.\n\nADS\nThe free version shows a few ads from Google AdMob: a banner at the bottom of some screens and an occasional ad in the list. There are no ads during setup, on payment screens or on the lock screen, and Pro removes them all. The ads SDK may use device identifiers, as explained in our privacy policy and the Data safety section.\n\nGOOD TO KNOW\n• Messages that never showed as a notification (muted chats, or a chat you had open) can't be recovered\n• Some phones stop background apps to save battery. If logging stops, allow Notification Logger to run in the background\n\nWorks on Android 7.0 and above, on phones, tablets and foldables, in light and dark themes.\n\nQuestions or ideas? Write to us at aaatech2014@gmail.com.",
+  "whatsnew": "Notification Logger is now free to download.\n• All-new design: search, filters, conversations grouped, dark theme, tablet layout\n• See deleted and removed messages, and why they disappeared\n• Insights: who notifies you most, and when\n• Pro, one-time: unlimited history, CSV export, keyword alerts, app lock, no ads\n• Bought the app before? Pro is yours, free.",
+  "feature": "feature-graphic.png",
+  "shots": [
+   "screenshot-01.png",
+   "screenshot-02.png",
+   "screenshot-03.png",
+   "screenshot-04.png",
+   "screenshot-05.png",
+   "screenshot-06.png",
+   "screenshot-07.png",
+   "screenshot-08.png"
+  ]
+ },
+ "com.aaatech.qrcodegenerator": {
+  "title": "QR Code Generator & Scanner",
+  "short": "Scan any QR or barcode in a tap. Make custom QR codes for Wi-Fi, UPI and links.",
+  "description": "Point your camera at a code and get the right action instantly. QR Code Generator & Scanner reads every common QR code and barcode, shows you exactly where a link goes, and lets you make your own codes for your shop, visiting card or flyer.\n\nSCAN ANYTHING\n• Broad format support: QR codes, EAN-13, EAN-8, UPC, Code 128, Code 39, Data Matrix, PDF417 and Aztec\n• Flexible scanning: Scan live from your camera or from a photo in your gallery\n• Built-in camera tools: Flashlight, front/back camera switch and pinch-to-zoom for tricky codes\n• Works offline: Codes are read on your phone and never uploaded\n\nSMART ACTIONS FOR EVERY CODE\n• Links: See the real domain before you open it, with a warning for shortened or insecure links\n• Wi-Fi: Connect in one tap or copy the password\n• UPI payment codes: See the payee name and UPI ID first, then pay with the UPI app you already use\n• Contacts: Add directly to your phone book\n• Phone, SMS & email: Call, message or compose in a tap\n• Locations: Open straight in Maps\n• Events: Add directly to your calendar\n• Product barcodes: Search the web instantly\n• Text: Copy, share or search\n\nCREATE YOUR OWN CODES\n• All major types: Links, text, Wi-Fi, contacts, UPI, phone, SMS, email, location, events, social profiles, app links and barcodes\n• Live preview: See changes as you type, with built-in checks that catch mistakes before you print\n• Custom styling: Choose foreground and background colours and adjust the error-correction level\n• Ready to share: Save as PNG, share, or print straight from the app\n\nHISTORY\n• Organised log: Everything you scan and create is saved, with search and filter by type\n• Quick access: Star your favourites so they're always one tap away\n• Bulk actions: Select several items to share or delete at once\n\nPRIVACY FIRST\n• On-demand camera: Used only while the scan screen is open\n• Safe browsing: Links never open on their own unless you switch that on\n• Zero sign-up: No account needed\n\nGO PRO\nPro removes every ad and unlocks the tools small businesses ask for:\n• Custom branding: Add your logo in the centre of the code\n• Advanced design: Custom dot and eye shapes, gradients and templates\n• Action frames: Add frames with a call to action like \"Scan me\" or \"Pay here\"\n• Batch scan: Keep scanning to collect a list, then export it\n• Data management: Unlimited history and CSV export\n• Print-ready files: SVG, PDF and high-resolution PNG export\n\nChoose a monthly or yearly subscription, or pay once with Lifetime. Subscriptions renew automatically until cancelled; you can cancel anytime in Google Play under Payments & subscriptions.\n\nQuestions or ideas? Write to us at aaatech2014@gmail.com. We read every message.",
+  "whatsnew": "- Complete redesign, with dark theme and tablet support\n- Scan any QR code or barcode and get the right action: join Wi-Fi, check a UPI payee before you pay, see where a link really goes\n- Create codes for links, Wi-Fi, contacts, UPI and more, with a live preview\n- History keeps everything you scan and create\n- New Pro: logos, shapes, frames and templates, batch scan, SVG and PDF export, and no ads",
+  "feature": "feature-graphic.png",
+  "shots": [
+   "screenshot-01.png",
+   "screenshot-02.png",
+   "screenshot-03.png",
+   "screenshot-04.png",
+   "screenshot-05.png",
+   "screenshot-06.png",
+   "screenshot-07.png",
+   "screenshot-08.png"
+  ]
+ },
+ "com.aaatech.watertracker": {
+  "title": "Water Tracker",
+  "short": "Drink enough water without the fuss. Log in one tap, get gentle reminders.",
+  "description": "Drink enough water, without the fuss.\n\nWater Tracker is a calm, simple hydration app. Log a glass in one tap, get gentle reminders through the day, and see your week at a glance. No guilt, no noise, just a steady habit.\n\nLOG WATER IN ONE TAP\n• Quick-add 150, 250 or 500 ml, or tap Add water to log your usual amount\n• Custom amounts with a simple keypad and glass, mug and bottle presets\n• Forgot to log earlier? Change the time when you add it\n• Undo any entry, and swipe to delete\n• Millilitres or ounces, whichever you prefer\n\nA DAILY GOAL THAT FITS YOU\n• Set a goal between 1,000 and 4,000 ml\n• Add your weight for a personal suggestion (about 35 ml per kg)\n• A progress ring fills with water as you drink through the day\n\nGENTLE REMINDERS\n• Pick your own reminder times, every day, weekdays or weekends\n• Or turn on the smart schedule: set your wake and sleep times and how often, and your reminders are spread through the day\n• Silent by default, with sound only if you choose\n• Reminders stay quiet once you have reached your goal\n\nSEE YOUR PROGRESS\n• A weekly chart of how much you drink each day, with your goal line\n• Your average per day and your current streak\n• One rest day a week keeps your streak safe, because habits are built on consistency, not perfection\n\nA TIDE POOL THAT GROWS WITH YOU\nEvery day you reach your goal adds something to your own small tide pool: pebbles, shells, sea grass and fish. It grows from Puddle to Pond to Sea, and a missed day never takes anything away.\n\nMILESTONES AND A WEEKLY RECAP\n• Earn quiet milestones like First glass, Early riser, Full week and 100 litres\n• Every Sunday evening, a short recap of your week, with one useful tip, like adding a reminder for the time of day you tend to forget\n\nDESIGNED TO BE EASY ON THE EYES\n• A warm, calm design in light and dark themes\n• Large, readable numbers and support for larger text sizes\n\nYOUR DATA STAYS ON YOUR DEVICE\nYour water logs, goal and reminders are stored only on your phone. No account, no sign-up and no ads.\n\nWater Tracker is a general wellness app and is not a medical device. If you have a medical condition that affects how much you should drink, please follow your doctor's advice.",
+  "whatsnew": "First release",
+  "feature": "feature-graphic.png",
+  "shots": [
+   "screenshot-01.png",
+   "screenshot-02.png",
+   "screenshot-03.png",
+   "screenshot-04.png"
+  ]
+ },
+ "com.arun.agecalculator": {
+  "title": "Age Calculator - How old am I?",
+  "short": "Calculate your age in years, months, days, hours, minutes.",
+  "description": "Calculate your age in years, months, days, hours, minutes. How old am I calculator that helps you find days, months, years that have passed since your time of birth\n\nFeatures:\n- Calculate your perfect age in years, months and days.\n- You can find out how many Month and days to go for your next birthday.",
+  "whatsnew": "- Fixed a crash that could occur on app startup.\n- Various under-the-hood improvements.",
+  "feature": "feature-graphic.png",
+  "shots": [
+   "screenshot-01.png",
+   "screenshot-02.png",
+   "screenshot-03.png",
+   "screenshot-04.png",
+   "screenshot-05.png",
+   "screenshot-06.png",
+   "screenshot-07.png",
+   "screenshot-08.png",
+   "screenshot-09.png"
+  ]
+ },
+ "com.arun.fdcalculator": {
+  "title": "Financial Calculator - Fixed D",
+  "short": "Calculates the maturity value of your Fixed Deposit and helps to calculate EMI.",
+  "description": "Calculates the maturity value of your Fixed Deposit and EMI amount per month also share the details with others",
+  "whatsnew": "- Fixed the ad banner overlapping the navigation bar on newer Android versions.\n- Amounts now display with proper thousands separators based on your device's language/region.\n- Interest rate now rounds to 2 decimal places as you type.\n- Improved dark theme readability - softer background and clearer text/borders.\n- Fixed status bar icon color in light theme.",
+  "feature": "feature-graphic.png",
+  "shots": [
+   "screenshot-01.png",
+   "screenshot-02.png",
+   "screenshot-03.png",
+   "screenshot-04.png",
+   "screenshot-05.png",
+   "screenshot-06.png",
+   "screenshot-07.png",
+   "screenshot-08.png",
+   "screenshot-09.png",
+   "screenshot-10.png",
+   "screenshot-11.png",
+   "screenshot-12.png",
+   "screenshot-13.png",
+   "screenshot-14.png"
+  ]
+ },
+ "com.arun.indiapost": {
+  "title": "All India Pincode Search",
+  "short": "User can search pincode for India to see the result.",
+  "description": "User can search for valid indian pincode to check detail address for the pinccode.",
+  "whatsnew": "* New UI added\n* Search history added\n* Bug fixes & Performance Improvement",
+  "feature": "feature-graphic.png",
+  "shots": [
+   "screenshot-01.png",
+   "screenshot-02.png",
+   "screenshot-03.png",
+   "screenshot-04.png",
+   "screenshot-05.png",
+   "screenshot-06.png",
+   "screenshot-07.png",
+   "screenshot-08.png",
+   "screenshot-09.png",
+   "screenshot-10.png",
+   "screenshot-11.png",
+   "screenshot-12.png"
+  ]
+ }
+}
